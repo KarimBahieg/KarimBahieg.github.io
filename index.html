@@ -54,9 +54,9 @@ a{color:inherit}button{font:inherit;color:inherit}
 .links a:hover{background:var(--card);color:var(--ink)}
 @media(max-width:620px){.nav .wrap{flex-wrap:nowrap;min-height:58px}.links{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent)}.links::-webkit-scrollbar{display:none}.links a{flex:none;padding:10px 10px;font-size:14px;min-height:44px;display:inline-flex;align-items:center}}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
-.nav{position:sticky;top:calc(env(safe-area-inset-top,0px) + 10px);z-index:20;background:transparent;border-bottom:0;padding-top:10px}
-.nav .wrap{flex-wrap:nowrap;min-height:0;padding:6px 10px 6px 18px;border:1.5px solid var(--line);border-radius:999px;background:color-mix(in srgb,var(--bg) 78%,transparent);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);transition:background .2s,border-color .2s}
-.nav.scrolled .wrap{background:color-mix(in srgb,var(--bg) 92%,transparent);border-color:var(--ink)}
+.nav{position:sticky;top:calc(env(safe-area-inset-top,0px) + 10px);z-index:20;background:transparent;border-bottom:0;padding-top:10px;-webkit-backdrop-filter:none;backdrop-filter:none}
+.nav .wrap{flex-wrap:nowrap;min-height:0;padding:6px 10px 6px 18px;border:1.5px solid var(--line);border-radius:999px;background:var(--card2);-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:0 4px 18px rgba(0,0,0,.08);transition:border-color .2s,box-shadow .2s}
+.nav.scrolled .wrap{background:var(--card2);border-color:var(--ink)}
 @media(max-width:600px){.nav .wrap{padding:4px 6px 4px 14px}}
 </style>
 <header class="nav" id="nav"><div class="wrap">
