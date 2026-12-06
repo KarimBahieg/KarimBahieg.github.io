@@ -693,9 +693,17 @@ footer a{padding:12px 0}
 .cl{display:flex;flex-wrap:wrap;gap:10px}
 .addr{font-size:clamp(20px,2.6vw,30px);font-weight:600;letter-spacing:-.02em;user-select:all;overflow-wrap:anywhere}
 footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:32px 48px;color:var(--mu);font-size:14px}
+.signame{margin:0 0 20px;text-align:left;font-weight:700;letter-spacing:-.045em;line-height:1;font-size:clamp(36px,8.5vw,92px);color:var(--ink);user-select:none}
+.signame span{display:inline-block;transition:transform .18s ease,color .18s ease;transform-origin:50% 75%}
+.signame span.gap{width:.3em}
+.signame span:not(.gap):hover{transform:scale(1.35) translateY(-.05em);color:var(--ac)}
+@media(prefers-reduced-motion:reduce){.signame span{transition:none}.signame span:not(.gap):hover{transform:none}}
 </style>
 </main>
-<div class="wrap"><footer><span>© 2026 Karim Bahieg Zaghloul</span><a href="#top">Back to top</a></footer></div>
+<div class="wrap">
+  <div class="signame" aria-label="Karim Bahieg Zaghloul"><span>K</span><span>a</span><span>r</span><span>i</span><span>m</span><span class="gap"></span><span>B</span><span>a</span><span>h</span><span>i</span><span>e</span><span>g</span><span class="gap"></span><span>Z</span><span>a</span><span>g</span><span>h</span><span>l</span><span>o</span><span>u</span><span>l</span></div>
+  <footer><span>© 2026 Karim Bahieg Zaghloul</span><a href="#top">Back to top</a></footer>
+</div>
 
 <script>
 {
